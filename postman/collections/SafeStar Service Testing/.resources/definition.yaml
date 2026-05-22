@@ -12,6 +12,10 @@ variables:
   vehicleID: "1002"
   safetyScanID: ""
   diagnosticRunID: ""
+  driverProfileId: ""
+  vehicleId: ""
+  runId: ""
+  reportId: ""
 auth:
   type: jwt
   credentials:

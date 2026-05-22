@@ -1,0 +1,12 @@
+workspace:
+  id: 48f315c4-1563-4318-a3e0-f0cdc2f7816c
+cloudResources:
+  collections:
+    ../postman/collections/SafeStar Service API: 54542051-7def3c43-860e-4d4d-9ed1-9b99e98025e2
+    ../postman/collections/SafeStar Service Testing: 54542051-140d5d91-4a68-4ba8-a475-4d76920303cf
+  environments:
+    ../postman/environments/Local.environment.yaml: 54542051-5a567376-938b-450c-9428-d18826c13561
+    ../postman/environments/Prod.environment.yaml: 54542051-7c63e1ca-8585-4971-a621-56620bfb5a59
+    ../postman/environments/Test.environment.yaml: 54542051-59210db4-dfa1-406f-a9ba-3a324e4fa2a7
+  specs:
+    ../postman/specs/SafeStar_Spec.yaml: 676f0eb0-e48c-4c76-9ec8-a1bfd01a2dbf
